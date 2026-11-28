@@ -10,14 +10,16 @@ const experiences = [
         company: "Locofast",
         logo: locofastLogo,
         fullCover: true,
-        role: "Software Developer Engineer",
+        role: "Software Development Engineer",
         date: "Sept 2026 - Present",
-        location: "Delhi, India",
+        location: "Delhi, India, Onsite",
         isCurrent: true,
         description: [
-            "Engineering core platform features for <strong>India's largest B2B textile marketplace</strong>, digitizing fabric procurement and supply chain workflows connecting <strong>700+ apparel brands</strong> with <strong>500+ verified mills</strong>.",
-            "Building real-time <strong>digital order tracking</strong>, automated demand-routing, and supplier portal services, accelerating sample turnaround and procurement fulfillment pipelines.",
-            "Architecting scalable <strong>backend services and APIs</strong> with transaction safety, robust data modeling, and performance optimizations across high-volume marketplace orders.",
+            "Implemented <strong>AI-powered visual sample matching</strong> using <strong>PostgreSQL pgvector</strong>, matching uploaded sample/RFQ images to in-stock hanger inventory and reducing manual mill shortlisting time by <strong>~65%</strong>.",
+            "Built the internal <strong>Admin portal (React, NestJS)</strong> with dashboard, customer management, reports, sort-number pricing, and <strong>GSTIN validation</strong>, centralizing ops, pricing, and compliant B2B onboarding.",
+            "Shipped the <strong>Agent workspace</strong> — call logs, customer 360°, RFQ tracking, Browse Catalogue, and <strong>hash-based catalogue sharing</strong> — cutting catalogue handoff time by <strong>~55%</strong> vs. manual rate sheets.",
+            "Modeled and delivered domain data with <strong>Prisma ORM</strong> on <strong>MySQL transactions</strong> for catalogue shares, sort-number pricing, and customer–agent mappings, keeping multi-step agent flows consistent under concurrency.",
+            "Implemented <strong>MJML</strong> and <strong>Resend</strong> for sample flows, triggering stage-specific customer and Agent emails."
         ]
     },
     {
