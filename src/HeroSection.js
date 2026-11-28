@@ -217,14 +217,14 @@ const HeroSection = () => {
                             </Tooltip>
                         </p>
                         <p className="bio-reachout" style={{ marginTop: '1.5rem' }}>
-                            Lately, I've been building  —{" "}
+                            Currently, I'm been building  —{" "}
                             <a
-                                href="https://synckro.vercel.app/"
+                                href="https://uncold.vercel.app/"
                                 target="_blank"
                                 rel="noreferrer"
                                 className="cta-pill-primary"
                             >
-                                <span>SyncKro</span>
+                                <span>UnCold</span>
                                 <OpenInNewIcon className="cta-icon" />
                             </a>
                         </p>
